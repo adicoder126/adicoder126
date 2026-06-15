@@ -45,3 +45,11 @@
 📧 Email: a71113249@gmail.com
 
 💼 LinkedIn: https://www.linkedin.com/in/aditya-gupta-262064326 
+
+ ## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adicoder126&show_icons=true&theme=dark)
+
+## Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adicoder126&layout=compact&theme=dark)
