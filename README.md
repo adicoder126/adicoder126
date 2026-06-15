@@ -44,4 +44,4 @@
 
 📧 Email: a71113249@gmail.com
 
-💼 LinkedIn: Add Your LinkedIn Link
+💼 LinkedIn: https://www.linkedin.com/in/aditya-gupta-262064326 
