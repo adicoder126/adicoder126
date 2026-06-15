@@ -42,6 +42,6 @@
 
 ## Connect With Me
 
-📧 Email: your-email@gmail.com
+📧 Email: a71113249@gmail.com
 
 💼 LinkedIn: Add Your LinkedIn Link
