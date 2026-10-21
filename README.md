@@ -1,4 +1,4 @@
-# Hi 👋, I'm Aditya Gupta
+# Hi 👋, I'm Vansh Goyal
 
 🎓 B.Tech CSE Student
 
